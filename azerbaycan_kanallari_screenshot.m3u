@@ -1,0 +1,133 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="HTV GENCE" group-title="AZ - AZERBAYCAN",HTV GENCE
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470891
+#EXTINF:-1 tvg-name="AZAD AZERBAYCAN" group-title="AZ - AZERBAYCAN",Azad Azərbaycan
+http://flussonic.izone.az:80/azadazerbaycan/index.m3u8
+#EXTINF:-1 tvg-name="AZAD AZERBAYCAN" group-title="AZ - AZERBAYCAN",AZAD AZERBAYCAN
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470852
+#EXTINF:-1 tvg-name="AZAD AZERBAYCAN HD" group-title="AZ - AZERBAYCAN",AZAD AZERBAYCAN HD
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470851
+#EXTINF:-1 tvg-name="XEZER TV" group-title="AZ - AZERBAYCAN",XƏZƏR TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470841
+#EXTINF:-1 tvg-name="XEZER TV HD" group-title="AZ - AZERBAYCAN",XƏZƏR TV HD
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470840
+#EXTINF:-1 tvg-name="XEZER TV HD" group-title="AZ - AZERBAYCAN",XƏZƏR TV HD*
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470840
+#EXTINF:-1 tvg-name="Xezer" group-title="AZ - AZERBAYCAN",Xəzər
+http://flussonic.izone.az:80/xezertv/index.m3u8
+#EXTINF:-1 tvg-name="Xazar TV" group-title="AZ - AZERBAYCAN",Xəzər TV
+http://f8cwq5dt.akticatv.ru/iptv/CNGYQL777HWV55/2199/index.m3u8
+#EXTINF:-1 tvg-name="ARB TV Region" group-title="AZ - AZERBAYCAN",ARB TV (Region TV)
+http://flussonic.izone.az:80/arb/index.m3u8
+#EXTINF:-1 tvg-name="Space TV" group-title="AZ - AZERBAYCAN",Space TV
+http://flussonic.izone.az:80/spacetv/index.m3u8
+#EXTINF:-1 tvg-name="Real TV" group-title="AZ - AZERBAYCAN",Real TV
+http://flussonic.izone.az:80/realtv/index.m3u8
+#EXTINF:-1 tvg-name="AZTV" group-title="AZ - AZERBAYCAN",AZTV
+http://flussonic.izone.az:80/aztv/index.m3u8
+#EXTINF:-1 tvg-name="Ictimai TV" group-title="AZ - AZERBAYCAN",İctimai TV
+http://flussonic.izone.az:80/ictimaitv/index.m3u8
+#EXTINF:-1 tvg-name="Medeniyyet TV" group-title="AZ - AZERBAYCAN",Mədəniyyət TV
+http://flussonic.izone.az:80/medeniyyet/index.m3u8
+#EXTINF:-1 tvg-name="FTV HD" group-title="AZ - AZERBAYCAN",FTV HD
+https://vsrvi.az-streamingserver.com:3833/live/ofhwiwudlive.m3u8
+#EXTINF:-1 tvg-name="Dunya TV" group-title="AZ - AZERBAYCAN",Dünya TV
+http://flussonic.izone.az:80/dunyatv/index.m3u8
+#EXTINF:-1 tvg-name="ARB 24" group-title="AZ - AZERBAYCAN",ARB 24
+http://flussonic.izone.az:80/arb24/index.m3u8
+#EXTINF:-1 tvg-name="ARB Gunesh" group-title="AZ - AZERBAYCAN",ARB Günəş
+http://flussonic.izone.az:80/arbgunesh/index.m3u8
+#EXTINF:-1 tvg-name="BAKU TV" group-title="AZ - AZERBAYCAN",BAKU TV
+https://rtmp.baku.tv/live/bakutv_720p.m3u8
+#EXTINF:-1 tvg-name="Kepez TV" group-title="AZ - AZERBAYCAN",Kəpəz TV
+http://85.132.61.184:8080/arbkepez/live/index.m3u8
+#EXTINF:-1 tvg-name="Idman Azerbaycan" group-title="AZ - AZERBAYCAN",İdman Azərbaycan
+http://flussonic.izone.az:80/idmanaz/index.m3u8
+#EXTINF:-1 tvg-name="CBC Sport HD" group-title="AZ - AZERBAYCAN",CBC Sport HD
+http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
+#EXTINF:-1 tvg-name="MuzTv Azerbaycan" group-title="AZ - AZERBAYCAN",MuzTv Azərbaycan
+http://flussonic.izone.az:80/muztvaz/index.m3u8
+#EXTINF:-1 tvg-name="TMB TV" group-title="AZ - AZERBAYCAN",TMB TV
+http://flussonic.izone.az:80/tmb/index.m3u8
+#EXTINF:-1 tvg-name="Az News TV" group-title="AZ - AZERBAYCAN",Az News TV
+https://edge1.socialsmart.tv/aznews/smil/aznews/720p/chunks.m3u8
+#EXTINF:-1 tvg-name="Alvin TV" group-title="AZ - AZERBAYCAN",Alvin TV
+http://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/hissa_siyahisi_w173010177.m3u8
+#EXTINF:-1 tvg-name="CBC TV Azerbaijan" group-title="AZ - AZERBAYCAN",Fox / CBC TV Azərbaycan
+http://flussonic.izone.az:80/cbc/index.m3u8
+#EXTINF:-1 tvg-name="7/24 Bozbash Pictures TV" group-title="AZ - AZERBAYCAN",7/24 BOZBASH PICTURES TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/472308
+#EXTINF:-1 tvg-name="CTV AZ" group-title="AZ - AZERBAYCAN",CTV AZ
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/475374
+#EXTINF:-1 tvg-name="CTV SINEMA" group-title="AZ - AZERBAYCAN",CTV SİNEMA
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/472310
+#EXTINF:-1 tvg-name="CTV YERLI" group-title="AZ - AZERBAYCAN",CTV YERLİ
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/472309
+#EXTINF:-1 tvg-name="CTV MUSIC" group-title="AZ - AZERBAYCAN",CTV MUSIC
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470901
+#EXTINF:-1 tvg-name="CBC HD" group-title="AZ - AZERBAYCAN",CBC HD
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/95371
+#EXTINF:-1 tvg-name="Alvin Channel TV Mingachevir" group-title="AZ - AZERBAYCAN",ALVIN CHANNEL TV (MİNGƏÇEVİR)
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470899
+#EXTINF:-1 tvg-name="Qafqaz TV" group-title="AZ - AZERBAYCAN",QAFQAZ TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470898
+#EXTINF:-1 tvg-name="APA TV" group-title="AZ - AZERBAYCAN",APA Televizor
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470896
+#EXTINF:-1 tvg-name="Konul TV" group-title="AZ - AZERBAYCAN",KÖNÜL TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470894
+#EXTINF:-1 tvg-name="106.3FM" group-title="AZ - AZERBAYCAN",106.3 FM
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470895
+#EXTINF:-1 tvg-name="FTV" group-title="AZ - AZERBAYCAN",FTV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470893
+#EXTINF:-1 tvg-name="SHOWPLUS TV" group-title="AZ - AZERBAYCAN",SHOWPLUS TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470892
+#EXTINF:-1 tvg-name="KANAL 52 AZ" group-title="AZ - AZERBAYCAN",KANAL 52 AZ
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470890
+#EXTINF:-1 tvg-name="AZ STAR TV" group-title="AZ - AZERBAYCAN",AZ STAR TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470889
+#EXTINF:-1 tvg-name="LIVE TV AZ" group-title="AZ - AZERBAYCAN",CANLI TV AZ
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470888
+#EXTINF:-1 tvg-name="AL ZAHRA TV" group-title="AZ - AZERBAYCAN",ƏL ZƏHRA TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470887
+#EXTINF:-1 tvg-name="QEBELE TV" group-title="AZ - AZERBAYCAN",QƏBƏLƏ TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470886
+#EXTINF:-1 tvg-name="AZAD SOZ TV" group-title="AZ - AZERBAYCAN",AZAD SÖZ TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470885
+#EXTINF:-1 tvg-name="POPAZERI MUZIK" group-title="AZ - AZERBAYCAN",POPAZƏRİ MUZİK
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470884
+#EXTINF:-1 tvg-name="TMB AZ" group-title="AZ - AZERBAYCAN",TMB AZ
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470828
+#EXTINF:-1 tvg-name="SON UMID TV" group-title="AZ - AZERBAYCAN",SON ÜMİD TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415124
+#EXTINF:-1 tvg-name="KANAL ON4" group-title="AZ - AZERBAYCAN",KANAL ON4
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415119
+#EXTINF:-1 tvg-name="AGRO TV AZERBAYCAN" group-title="AZ - AZERBAYCAN",AGRO TV AZƏRBAYCAN
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415118
+#EXTINF:-1 tvg-name="LIVE TV" group-title="AZ - AZERBAYCAN",LIVE TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415117
+#EXTINF:-1 tvg-name="KONUL TV" group-title="AZ - AZERBAYCAN",KÖNÜL TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415113
+#EXTINF:-1 tvg-name="GEMAZ TV" group-title="AZ - AZERBAYCAN",GEMAZ TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415112
+#EXTINF:-1 tvg-name="VASTOK TV" group-title="AZ - AZERBAYCAN",VASTOK TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415144
+#EXTINF:-1 tvg-name="KEPEZ TV GENCE" group-title="AZ - AZERBAYCAN",KƏPƏZ TV (GƏNCƏ)
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415119
+#EXTINF:-1 tvg-name="KANAL 35 NAXCIVAN" group-title="AZ - AZERBAYCAN",KANAL 35 NAXÇIVAN
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415109
+#EXTINF:-1 tvg-name="NAXCIVAN TV" group-title="AZ - AZERBAYCAN",NAXÇIVAN TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415108
+#EXTINF:-1 tvg-name="AN.T" group-title="AZ - AZERBAYCAN",AN.T
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415103
+#EXTINF:-1 tvg-name="AZNEWS TV" group-title="AZ - AZERBAYCAN",AZNEWS TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/295628
+#EXTINF:-1 tvg-name="TRT 1" group-title="AZ - AZERBAYCAN",TRT 1
+http://flussonic.izone.az:80/trt1/index.m3u8
+#EXTINF:-1 tvg-name="TRT AVAZ" group-title="AZ - AZERBAYCAN",TRT AVAZ
+http://flussonic.izone.az:80/trtavaz/index.m3u8
+#EXTINF:-1 tvg-name="TRT Belgesel" group-title="AZ - AZERBAYCAN",TRT Belgesel
+http://flussonic.izone.az:80/trtbelgesel/index.m3u8
+#EXTINF:-1 tvg-name="Show TV" group-title="AZ - AZERBAYCAN",Show TV
+http://flussonic.izone.az:80/showtv/index.m3u8
+#EXTINF:-1 tvg-name="ATV Turkiye HD" group-title="AZ - AZERBAYCAN",ATV Türkiye HD
+http://erlyvideo.izone.az:80/atvhd/index.m3u8
